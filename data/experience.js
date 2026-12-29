@@ -15,11 +15,11 @@ export const experience = [
   {
     company: "Shomri & kPhone",
     employers: [{ name: "Shomri", url: "https://shomri.com" }, { name: "kPhone" }],
-    role: "Head of Technical Systems",
+    role: "Head of Technical Support",
     duration: "11/2026 - Present",
     location: "Addis Ababa, Ethiopia",
     description:
-      "Heading technical systems for a multi-platform content-filtering product for iPhone, spanning Safari filtering, device management, and the parent and admin portals.",
+      "Leading technical support for a multi-platform content-filtering product for iPhone, spanning Safari filtering, device management, and the parent and admin portals.",
     highlights: [
       "Building and maintaining in-house support tools, including in-app bug reporting, ticketing, and an agent inbox, on Python (FastAPI), PostgreSQL, and Vue 3.",
       "Setting up support workflows, automations, and AI support agents.",

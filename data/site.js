@@ -14,7 +14,7 @@ export const profile = {
   ],
   role: "Software Engineer",
   /** Current post, shown beside the general role. */
-  position: { title: "Head of Technical Systems", company: "Shomri & kPhone" },
+  position: { title: "Head of Technical Support", company: "Shomri & kPhone" },
   location: "Addis Ababa, Ethiopia",
   timezone: "Africa/Addis_Ababa",
   utc: "UTC+03:00",
