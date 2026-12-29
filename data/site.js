@@ -13,6 +13,8 @@ export const profile = {
     { latin: "Teferi", geez: "ተፈሪ", role: "Grandfather's name" },
   ],
   role: "Software Engineer",
+  /** Current post, shown beside the general role. */
+  position: { title: "Head of Technical Systems", company: "Shomri & kPhone" },
   location: "Addis Ababa, Ethiopia",
   timezone: "Africa/Addis_Ababa",
   utc: "UTC+03:00",
@@ -167,7 +169,7 @@ export const shortName = `${profile.first} ${profile.last}`;
 export const faq = [
   {
     question: `Who is ${shortName}?`,
-    answer: `${shortName} (full name ${fullName}) is a software engineer based in ${profile.location}. Kidus builds complete products across web, mobile, backend, applied AI, and smart contracts, from the interface down to the data model and deployment.`,
+    answer: `${shortName} (full name ${fullName}) is a software engineer based in ${profile.location}, and ${profile.position.title} at ${profile.position.company}. Kidus builds complete products across web, mobile, backend, applied AI, and smart contracts, from the interface down to the data model and deployment.`,
   },
   {
     question: `Is ${shortName} the same person as ${fullName}?`,

@@ -1176,9 +1176,10 @@ body.is-light .site-nav.is-condensed {
 }
 
 .manifesto-sigil {
-  width: clamp(72px, 8vw, 108px);
+  width: clamp(116px, 11vw, 152px);
+  /* Pull in the empty margin around the figure so it lines up with the text. */
+  margin-left: -1.25rem;
   aspect-ratio: 1;
-  opacity: 0.85;
   /* The mark ships on a near-black plate; lighten drops it into the card. */
   mix-blend-mode: lighten;
   animation: sigil-float 6s ease-in-out infinite;
@@ -1188,6 +1189,8 @@ body.is-light .site-nav.is-condensed {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  /* Fine linework goes dim when scaled down; lift it back up. */
+  filter: brightness(1.5);
 }
 
 @keyframes sigil-float {

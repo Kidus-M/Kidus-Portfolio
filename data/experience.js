@@ -1,6 +1,7 @@
 /**
  * @typedef {Object} Experience
  * @property {string} company
+ * @property {{ name: string, url?: string }[]} [employers] Separate companies when one entry covers sister companies.
  * @property {string} role
  * @property {string} duration
  * @property {string} [location]
@@ -12,12 +13,29 @@
 
 export const experience = [
   {
-    company: "Andro Solutions",
-    role: "Senior Software Developer",
-    duration: "03/2025 - Present",
+    company: "Shomri & kPhone",
+    employers: [{ name: "Shomri", url: "https://shomri.com" }, { name: "kPhone" }],
+    role: "Head of Technical Systems",
+    duration: "11/2026 - Present",
     location: "Addis Ababa, Ethiopia",
     description:
-      "Leading scalable client web platforms across frontend, backend, deployment, and engineering mentorship.",
+      "Heading technical systems for a multi-platform content-filtering product for iPhone, spanning Safari filtering, device management, and the parent and admin portals.",
+    highlights: [
+      "Building and maintaining in-house support tools, including in-app bug reporting, ticketing, and an agent inbox, on Python (FastAPI), PostgreSQL, and Vue 3.",
+      "Setting up support workflows, automations, and AI support agents.",
+      "Tracing escalated issues across the iPhone apps, device management, and web portal to their root cause.",
+      "Owning technical help-centre articles, runbooks, and support metrics.",
+    ],
+    tags: ["FastAPI", "Python", "PostgreSQL", "Vue 3", "AI Agents"],
+    url: "https://shomri.com",
+  },
+  {
+    company: "Andro Solutions",
+    role: "Senior Software Developer",
+    duration: "03/2025 - 08/2026",
+    location: "Addis Ababa, Ethiopia",
+    description:
+      "Led scalable client web platforms across frontend, backend, deployment, and engineering mentorship.",
     highlights: [
       "Led a cross-functional team to develop scalable web platforms using Next.js, Node.js, and MongoDB.",
       "Optimized backend performance and implemented CI/CD pipelines, reducing deployment times by 40%.",
@@ -29,7 +47,7 @@ export const experience = [
   {
     company: "Oz Kitchen",
     role: "Lead Systems & Platform Engineer",
-    duration: "04/2026",
+    duration: "04/2026 - 09/2026",
     location: "Addis Ababa",
     description:
       "Architected and maintained an end-to-end operational platform for food production, customer ordering, kitchen workflows, and delivery logistics.",
@@ -61,7 +79,7 @@ export const experience = [
   {
     company: "Temaribet",
     role: "Full Stack Developer",
-    duration: "12/2025",
+    duration: "12/2025 - 05/2026",
     location: "Addis Ababa, Ethiopia",
     description:
       "Built production systems for an education technology platform serving Ethiopian high school students preparing for national exit examinations.",

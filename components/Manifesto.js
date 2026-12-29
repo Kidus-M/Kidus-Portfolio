@@ -41,10 +41,11 @@ export default function Manifesto() {
 
           <aside className="manifesto-card">
             <div className="manifesto-sigil" aria-hidden="true">
-              <Image src="/kidus-sigil.png" alt="" width={128} height={128} />
+              <Image src="/sigil-suit.png" alt="" width={160} height={160} />
             </div>
             <dl>
               {[
+                ["Now", `${profile.position.title}, ${profile.position.company}`],
                 ["Based", profile.location],
                 ["Focus", "End-to-end product systems"],
                 ["Status", "Open to new work"],
